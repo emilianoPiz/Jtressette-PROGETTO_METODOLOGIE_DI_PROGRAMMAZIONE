@@ -1,0 +1,6 @@
+nickname:neo2
+avatar:assets/avatars/avatar1.jpg
+partite_giocate:1
+partite_vinte:1
+partite_perse:0
+livello:1
